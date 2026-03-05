@@ -124,8 +124,7 @@ export default function LandingPage() {
           tag="Our Commitment"
           tagIcon={Award}
           videoSrc=""
-          imageSrc="http://img.b2bpic.net/free-vector/extended-warranty-service-stamp-with-tick-mark-design_1017-61518.jpg"
-          imageAlt="Quality assurance and warranty"
+          mediaAnimation="opacity"
           mediaPosition="right"
           accordionItems={[
             {
@@ -143,7 +142,6 @@ export default function LandingPage() {
           ]}
           buttons={[{ text: "View All Benefits", href: "#contact" }]}
           useInvertedBackground={false}
-          mediaAnimation="opacity"
         />
       </div>
 
